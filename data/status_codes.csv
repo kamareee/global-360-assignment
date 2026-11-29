@@ -1,0 +1,7 @@
+status_code,status_label
+1,Lodged
+2,Assessing
+3,Approved
+4,Settled
+5,Declined
+6,Withdrawn

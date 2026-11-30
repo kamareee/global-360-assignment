@@ -31,6 +31,6 @@ uv run jupyter lab src/analysis.ipynb
 In JupyterLab, run the notebook cells from top to bottom. The notebook loads its CSV inputs from the repository's `data/` directory, so keep that folder in place.
 
 ### AI usage note
-- Gemini Neon (AI Assistant): Used as a collaborative tool to accelerate exploratory data profiling, draft DuckDB validation SQL queries, and improve stakeholder documentation.
-- Local Execution Environment (DuckDB + Jupyter + uv): Every query, row count, and anomaly cited in this submission was executed and verified locally against the five supplied CSV files inside a reproducible Jupyter notebook.
+- Gemini Neon (AI Assistant): Used as a collaborative tool to accelerate exploratory data profiling with spec, draft DuckDB validation SQL queries, and improve stakeholder documentation.
+- Local Execution Environment (DuckDB + Jupyter + uv): Every query in this submission was executed and verified locally against the five supplied CSV files inside a reproducible Jupyter notebook.
 
